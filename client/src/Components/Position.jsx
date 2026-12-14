@@ -1,21 +1,16 @@
-import Typewriter from "typewriter-effect";
+const defaultPositions = [
+  "Software Developer",
+  "Product Software Engineer",
+  "Interactive Developer",
+  "Unity Developer",
+];
 
-const Position = ({ positions }) => {
-  return (
-    <Typewriter 
-      options={{
-        strings: positions || [
-          "Software Developer",
-          "Product Software Engineer",
-          "Interactive Developer",
-          "Unity Developer",
-        ],
-        autoStart: true,
-        loop: true,
-        deleteSpeed: 70,
-      }}
-    />
-  );
-};
+const Position = ({ positions }) => (
+  <ul className="roles">
+    {(positions || defaultPositions).map((position) => (
+      <li key={position}>{position}</li>
+    ))}
+  </ul>
+);
 
 export default Position;
