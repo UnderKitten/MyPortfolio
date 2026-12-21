@@ -4,7 +4,6 @@ import { lazy } from "react";
 
 const Projects = lazy(() => import("./Pages/Projects"));
 const ProjectDetail = lazy(() => import("./Pages/ProjectDetail"));
-const Resume = lazy(() => import("./Pages/Resume"));
 const NotFound = lazy(() => import("./Pages/NotFound"));
 
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
@@ -20,7 +19,6 @@ const App = () => {
               <Route path="/" element={<Home />} />
               <Route path="/projects" element={<Projects />} />
               <Route path="/projects/:id" element={<ProjectDetail />} />
-              <Route path="/resume" element={<Resume />} />
               <Route path="*" element={<NotFound />} />
             </Route>
           </Routes>
